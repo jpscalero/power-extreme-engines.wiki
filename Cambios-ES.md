@@ -44,9 +44,12 @@ Historial completo con todos los detalles: [CHANGELOG.es.md](https://github.com/
 ## Sin publicar (herramientas del repositorio)
 
 ### Añadido
+- Mod complementario Power Extreme Money x20 para ETS2 y ATS: multiplica por 20 las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
+- Generador, plantillas originales, metadatos, soporte en empaquetador y validador, y paquetes `Power_Extreme_Money_x20_ETS2_v1.1.scs` y `Power_Extreme_Money_x20_ATS_v1.1.scs`.
+- Documentación de Money x20: `docs/MONEY.es.md`, `docs/MONEY.md`, [Money x20 (ES)](Money-x20-ES) y [Money x20](Money-x20).
 - Módulo de especificación compartida `scripts/mod_spec.py`.
 - Validador `scripts/validate.py`.
-- Pruebas unitarias en `tests/test_mod.py`.
+- 25 pruebas unitarias en `tests/test_mod.py`.
 - Workflow de CI (`ci.yml`) y workflow de release actualizado.
 - Formularios de issues (EN/ES), plantilla de pull request, Dependabot, `.gitattributes` y `.editorconfig`.
 - Documentación bilingüe: README, guía de instalación, tablas de compatibilidad, guía de desarrollo, políticas y wiki.

@@ -42,9 +42,12 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power
 ## Unreleased (repository tooling)
 
 ### Added
+- Power Extreme Money x20 companion mod for ETS2 and ATS: multiplies job income by 20 with the native economy file and five changed values.
+- Money x20 generator, stock templates, metadata, packer/validator support and packages `Power_Extreme_Money_x20_ETS2_v1.1.scs` and `Power_Extreme_Money_x20_ATS_v1.1.scs`.
+- Money x20 documentation: `docs/MONEY.md`, `docs/MONEY.es.md`, [Money x20](Money-x20) and [Money x20 (ES)](Money-x20-ES).
 - Shared specification module `scripts/mod_spec.py`.
 - Validator `scripts/validate.py`.
-- 17 unit tests in `tests/test_mod.py`.
+- 25 unit tests in `tests/test_mod.py`.
 - CI workflow (`ci.yml`) and updated release workflow.
 - Issue forms, pull request template, Dependabot, `.gitattributes` and `.editorconfig`.
 - Documentation: install guide, compatibility tables, development guide, full README.
