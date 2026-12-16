@@ -9,7 +9,7 @@
 High-performance engine suite for **Euro Truck Simulator 2** and **American Truck Simulator** (v1.58+).  
 It adds **599 engines per truck**, from **100 HP to 30,000 HP** in 50 HP steps.
 
-> 🇪🇸 Esta wiki también está en español: empieza en **[Inicio](Inicio-ES)**.
+> 🇪🇸 Esta wiki está completa en español: empieza en **[Inicio](Inicio-ES)**. Todo el repositorio (README, guías, políticas y plantillas) también está en inglés y español.
 
 ---
 
@@ -61,7 +61,7 @@ Full steps and troubleshooting: **[Installation](Installation)**.
 - **Correct internal names:** every unit is `eng_<hp>.<truck>.engine` in the real truck folder.
 - **Original engine sounds:** each engine includes the truck's own `sound.sui`.
 - **Separate ETS2 and ATS packages:** no mixed files, no conflicts between games.
-- **Automatic quality checks:** validator, 14 unit tests, CI on every push and pull request.
+- **Automatic quality checks:** validator, 15 unit tests, CI on every push and pull request.
 
 ### Technical summary
 

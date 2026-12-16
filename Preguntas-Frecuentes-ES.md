@@ -82,7 +82,7 @@ Sí. Todos cuestan lo mismo para poder probar cualquier potencia.
 
 ### ¿Puedo cambiar el precio, la curva o las RPM?
 
-Sí. Edita `scripts/mod_spec.py`, ejecuta `python scripts/generator.py` y luego las pruebas y `python scripts/validate.py`. Más detalles en [Scripts and Build](Scripts-and-Build) (en inglés).
+Sí. Edita `scripts/mod_spec.py`, ejecuta `python scripts/generator.py` y luego las pruebas y `python scripts/validate.py`. Más detalles en [Scripts y compilación](Scripts-y-Compilacion-ES).
 
 ### ¿Por qué `mercedes.actros2014` va sin guion bajo?
 
@@ -111,7 +111,7 @@ python scripts/validate.py --packages
 
 ### ¿Cómo publico una versión nueva?
 
-Cambia `package_version` en `manifest.sii`, haz commit y sube un tag `vX.Y`. La acción de release crea y publica los dos `.scs`. Más detalles en [Scripts and Build](Scripts-and-Build).
+Cambia `package_version` en `manifest.sii`, haz commit y sube un tag `vX.Y`. La acción de release crea y publica los dos `.scs`. Más detalles en [Scripts y compilación](Scripts-y-Compilacion-ES).
 
 ### ¿Dónde informo de un fallo?
 

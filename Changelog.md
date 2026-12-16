@@ -40,7 +40,7 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/ets2-
 ### Added
 - Shared specification module `scripts/mod_spec.py`.
 - Validator `scripts/validate.py`.
-- 14 unit tests in `tests/test_mod.py`.
+- 15 unit tests in `tests/test_mod.py`.
 - CI workflow (`ci.yml`) and updated release workflow.
 - Issue forms, pull request template, Dependabot, `.gitattributes` and `.editorconfig`.
 - Documentation: install guide, compatibility tables, development guide, full README.

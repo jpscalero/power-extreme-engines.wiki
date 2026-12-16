@@ -6,7 +6,7 @@ The repository has a validator, a unit test suite and two GitHub Actions workflo
 
 ## Unit tests
 
-File: `tests/test_mod.py` — 14 tests using the standard library `unittest`.
+File: `tests/test_mod.py` — 15 tests using the standard library `unittest`.
 
 ```bash
 python -m unittest discover -s tests -v
@@ -15,7 +15,7 @@ python -m unittest discover -s tests -v
 | Test class | Tests | What they check |
 | --- | --- | --- |
 | `TestSpec` | 5 | 599 HP values from 100 to 30,000; torque ratio; unique truck lists; rendered engine content; manifest version |
-| `TestRepository` | 3 | Manifest fields; both source trees valid (45 trucks, 26,955 engines); every truck listed in README and `docs/COMPATIBILITY.md` |
+| `TestRepository` | 4 | Manifest fields; both source trees valid (45 trucks, 26,955 engines); every truck listed in README and `docs/COMPATIBILITY.md` (EN/ES); all bilingual doc pairs exist |
 | `TestValidation` | 3 | Detects wrong accessory name, missing `sound.sui`, corrupt `.scs` archive |
 | `TestPackaging` | 2 | Builds both packages in a temporary folder and validates them; checks package contents and that ETS2/ATS files are not mixed |
 | `TestGenerator` | 1 | Generated ATS file equals the committed file |

@@ -30,7 +30,7 @@ ets2-antigravity-engines-extreme/
 │   ├── packer.py                # Builds the .scs packages
 │   └── validate.py              # Checks manifest, sources and packages
 ├── tests/
-│   └── test_mod.py              # 14 unit tests
+│   └── test_mod.py              # 15 unit tests
 ├── manifest.sii                 # Version and metadata
 ├── description.txt              # In-game description (EN/ES)
 ├── mod_icon.png                 # Mod icon

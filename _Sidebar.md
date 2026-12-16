@@ -19,7 +19,12 @@
 - [Compatibilidad ETS2](Compatibilidad-ETS2-ES)
 - [Compatibilidad ATS](Compatibilidad-ATS-ES)
 - [Catálogo de motores](Catalogo-de-Motores-ES)
+- [Estructura del mod](Estructura-del-Mod-ES)
+- [Scripts y compilación](Scripts-y-Compilacion-ES)
+- [Pruebas y CI](Pruebas-y-CI-ES)
 - [Preguntas frecuentes](Preguntas-Frecuentes-ES)
+- [Cambios](Cambios-ES)
+- [Contribuir](Contribuir-ES)
 
 ---
 [Repository](https://github.com/jpscalero/ets2-antigravity-engines-extreme)  

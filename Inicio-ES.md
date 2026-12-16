@@ -40,9 +40,14 @@ Guía completa y solución de problemas: **[Instalación](Instalacion-ES)**.
 | [Compatibilidad ETS2](Compatibilidad-ETS2-ES) | Los 26 camiones de ETS2 con nombre interno y carpeta |
 | [Compatibilidad ATS](Compatibilidad-ATS-ES) | Los 19 camiones de ATS con nombre interno y carpeta |
 | [Catálogo de motores](Catalogo-de-Motores-ES) | Rango de potencia, par, curva, campos SII y reglas de nombres |
+| [Estructura del mod](Estructura-del-Mod-ES) | Repositorio, contenido del `.scs`, carga de motores y manifiesto |
+| [Scripts y compilación](Scripts-y-Compilacion-ES) | Generador, empaquetador, validador, opciones y publicación |
+| [Pruebas y CI](Pruebas-y-CI-ES) | Pruebas unitarias, validador y workflows de GitHub Actions |
 | [Preguntas frecuentes](Preguntas-Frecuentes-ES) | Dudas comunes y respuestas |
+| [Cambios](Cambios-ES) | Historial de versiones |
+| [Contribuir](Contribuir-ES) | Cómo informar de errores y enviar cambios |
 
-Páginas técnicas completas en inglés: [Mod Structure](Mod-Structure), [Scripts and Build](Scripts-and-Build), [Testing and CI](Testing-and-CI), [Engine Catalog](Engine-Catalog), [FAQ](FAQ).
+English pages: **[Home](Home)**.
 
 ---
 
@@ -53,7 +58,7 @@ Páginas técnicas completas en inglés: [Mod Structure](Mod-Structure), [Script
 - **Nombres internos correctos:** cada unidad es `eng_<hp>.<truck>.engine` en la carpeta real del camión.
 - **Sonidos originales:** cada motor incluye el `sound.sui` del camión.
 - **Paquetes separados:** uno para ETS2 y otro para ATS.
-- **Controles automáticos:** validador, 14 pruebas unitarias y CI en cada push.
+- **Controles automáticos:** validador, 15 pruebas unitarias y CI en cada push.
 
 ### Resumen técnico
 
