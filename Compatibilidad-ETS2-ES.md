@@ -1,6 +1,6 @@
 # Compatibilidad — Euro Truck Simulator 2 (ES)
 
-Paquete: `Antigravity_Extreme_Engines_ETS2_v1.1.scs`  
+Paquete: `Power_Extreme_Engines_ETS2_v1.1.scs`  
 Camiones compatibles: **26**  
 Archivos de motor: **15.574** (26 × 599)  
 Versión objetivo: **ETS2 v1.58+**

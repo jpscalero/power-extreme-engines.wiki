@@ -7,7 +7,7 @@ This page explains how the repository and the `.scs` packages are organized.
 ## Repository layout
 
 ```text
-ets2-antigravity-engines-extreme/
+power-extreme-engines/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/          # Bug report and feature request forms
 │   ├── workflows/
@@ -95,7 +95,7 @@ SiiNunit
 {
 mod_package : .package_data {
 	package_version: "1.1"
-	display_name: "Antigravity Extreme Engines (ETS2 & ATS, 100-30,000 HP)"
+	display_name: "Power Extreme Engines (ETS2 & ATS, 100-30,000 HP)"
 	author: "jpscalero"
 	category[]: "engine"
 	icon: "mod_icon.png"
@@ -104,7 +104,7 @@ mod_package : .package_data {
 }
 ```
 
-- `package_version` is the only place to change the version. The packer names files from it (`Antigravity_Extreme_Engines_ETS2_v<version>.scs`, `Antigravity_Extreme_Engines_ATS_v<version>.scs`).
+- `package_version` is the only place to change the version. The packer names files from it (`Power_Extreme_Engines_ETS2_v<version>.scs`, `Power_Extreme_Engines_ATS_v<version>.scs`).
 - `description.txt` contains the English and Spanish description shown in the game.
 - `mod_icon.png` is shown in Mod Manager.
 

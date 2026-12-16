@@ -1,1 +1,1 @@
-Antigravity Extreme Engines · MIT License · [Repository](https://github.com/jpscalero/ets2-antigravity-engines-extreme) · [Releases](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases) · [Report an issue](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose)
+Power Extreme Engines · MIT License · [Repository](https://github.com/jpscalero/power-extreme-engines) · [Releases](https://github.com/jpscalero/power-extreme-engines/releases) · [Report an issue](https://github.com/jpscalero/power-extreme-engines/issues/new/choose)

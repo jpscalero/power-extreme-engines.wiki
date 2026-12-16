@@ -12,8 +12,8 @@ Todas las herramientas están en `scripts/` y usan solo la librería estándar d
 - Git (solo para clonar y hacer commits)
 
 ```bash
-git clone https://github.com/jpscalero/ets2-antigravity-engines-extreme.git
-cd ets2-antigravity-engines-extreme
+git clone https://github.com/jpscalero/power-extreme-engines.git
+cd power-extreme-engines
 ```
 
 No hace falta `pip install`.
@@ -99,8 +99,8 @@ Crea los archivos ZIP `.scs` con las carpetas de origen más `manifest.sii`, `de
 
 Los nombres salen de `manifest.sii`:
 
-- `Antigravity_Extreme_Engines_ETS2_v<version>.scs`
-- `Antigravity_Extreme_Engines_ATS_v<version>.scs`
+- `Power_Extreme_Engines_ETS2_v<version>.scs`
+- `Power_Extreme_Engines_ATS_v<version>.scs`
 
 Ejemplo:
 
@@ -173,7 +173,7 @@ El código de salida es `0` si todo va bien y `1` si hay errores.
 4. Crea y sube un tag:
 
    ```bash
-   git tag -a v1.2 -m "Antigravity Extreme Engines v1.2"
+   git tag -a v1.2 -m "Power Extreme Engines v1.2"
    git push origin v1.2
    ```
 

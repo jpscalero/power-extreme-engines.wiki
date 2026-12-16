@@ -12,10 +12,10 @@ English guide: **[Installation](Installation)**.
 
 | Juego | Archivo |
 | --- | --- |
-| ETS2 | `Antigravity_Extreme_Engines_ETS2_v1.1.scs` |
-| ATS | `Antigravity_Extreme_Engines_ATS_v1.1.scs` |
+| ETS2 | `Power_Extreme_Engines_ETS2_v1.1.scs` |
+| ATS | `Power_Extreme_Engines_ATS_v1.1.scs` |
 
-Descárgalos en [Releases](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases).
+Descárgalos en [Releases](https://github.com/jpscalero/power-extreme-engines/releases).
 
 > **No instales** los dos paquetes en el mismo juego. Usa solo el archivo del juego que vas a jugar.
 
@@ -32,7 +32,7 @@ Descárgalos en [Releases](https://github.com/jpscalero/ets2-antigravity-engines
    - No descomprimas el archivo `.scs`.
    - No lo renombres a `.zip`.
 4. Inicia el juego y abre el **Gestor de Mods**.
-5. Busca **Antigravity Extreme Engines (ETS2 & ATS, 100-30,000 HP)** en la lista de la izquierda.
+5. Busca **Power Extreme Engines (ETS2 & ATS, 100-30,000 HP)** en la lista de la izquierda.
 6. Selecciónalo y pásalo a la lista de mods activos de la derecha.
 7. Confirma los cambios. El juego recarga el perfil.
 8. Ve a un concesionario o a tu garaje, elige un camión compatible y abre la lista de motores.
@@ -58,7 +58,7 @@ El motor funciona en todos los camiones compatibles de ese juego, así que solo 
    - `MegaPower 750 HP`
    - `MegaPower 5000 HP`
    - `MegaPower 30000 HP`
-3. Si aparece un error, abre `Documentos\<juego>\game.log.txt` y busca `Antigravity` o `engine`.
+3. Si aparece un error, abre `Documentos\<juego>\game.log.txt` y busca `Power Extreme` o `engine`.
 
 ---
 

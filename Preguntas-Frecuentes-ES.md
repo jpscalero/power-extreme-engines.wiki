@@ -115,7 +115,7 @@ Cambia `package_version` en `manifest.sii`, haz commit y sube un tag `vX.Y`. La 
 
 ### ¿Dónde informo de un fallo?
 
-Usa los [formularios de issue](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose) e incluye juego, versión, camión, HP del motor y las líneas relevantes de `game.log.txt`.
+Usa los [formularios de issue](https://github.com/jpscalero/power-extreme-engines/issues/new/choose) e incluye juego, versión, camión, HP del motor y las líneas relevantes de `game.log.txt`.
 
 ---
 

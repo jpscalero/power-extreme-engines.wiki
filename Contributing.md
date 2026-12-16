@@ -1,12 +1,12 @@
 # Contributing
 
-Thank you for helping improve Antigravity Extreme Engines.
+Thank you for helping improve Power Extreme Engines.
 
 ---
 
 ## Report a bug
 
-Use the [Bug report form](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose) and include:
+Use the [Bug report form](https://github.com/jpscalero/power-extreme-engines/issues/new/choose) and include:
 
 - Game (ETS2 or ATS) and game version.
 - Mod version.
@@ -16,7 +16,7 @@ Use the [Bug report form](https://github.com/jpscalero/ets2-antigravity-engines-
 
 ## Suggest a feature
 
-Use the [Feature request form](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose). Say if it is for ETS2, ATS, both games or the scripts.
+Use the [Feature request form](https://github.com/jpscalero/power-extreme-engines/issues/new/choose). Say if it is for ETS2, ATS, both games or the scripts.
 
 ## Send a pull request
 
@@ -45,11 +45,11 @@ Use the [Feature request form](https://github.com/jpscalero/ets2-antigravity-eng
 
 ## Security
 
-Do not open a public issue for security problems in scripts or workflows. See [SECURITY.md](https://github.com/jpscalero/ets2-antigravity-engines-extreme/blob/master/SECURITY.md).
+Do not open a public issue for security problems in scripts or workflows. See [SECURITY.md](https://github.com/jpscalero/power-extreme-engines/blob/master/SECURITY.md).
 
 ## Code of conduct
 
-Be respectful and inclusive. See [CODE_OF_CONDUCT.md](https://github.com/jpscalero/ets2-antigravity-engines-extreme/blob/master/CODE_OF_CONDUCT.md).
+Be respectful and inclusive. See [CODE_OF_CONDUCT.md](https://github.com/jpscalero/power-extreme-engines/blob/master/CODE_OF_CONDUCT.md).
 
 ---
 

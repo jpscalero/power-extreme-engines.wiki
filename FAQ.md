@@ -111,7 +111,7 @@ Update `package_version` in `manifest.sii`, commit, then push a tag `vX.Y`. The 
 
 ### Where do I report a bug?
 
-Use the [issue forms](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose) and include game, version, truck, engine HP and relevant `game.log.txt` lines.
+Use the [issue forms](https://github.com/jpscalero/power-extreme-engines/issues/new/choose) and include game, version, truck, engine HP and relevant `game.log.txt` lines.
 
 ---
 

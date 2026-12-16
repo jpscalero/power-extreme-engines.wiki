@@ -1,4 +1,4 @@
-## 🚀 Antigravity Extreme Engines
+## 🚀 Power Extreme Engines
 
 ### English
 - [Home](Home)
@@ -27,6 +27,6 @@
 - [Contribuir](Contribuir-ES)
 
 ---
-[Repository](https://github.com/jpscalero/ets2-antigravity-engines-extreme)  
-[Releases](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases)  
-[Issues](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues)
+[Repository](https://github.com/jpscalero/power-extreme-engines)  
+[Releases](https://github.com/jpscalero/power-extreme-engines/releases)  
+[Issues](https://github.com/jpscalero/power-extreme-engines/issues)

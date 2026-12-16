@@ -1,6 +1,6 @@
-# 🚀 Antigravity Extreme Engines — Inicio (ES)
+# 🚀 Power Extreme Engines — Inicio (ES)
 
-![Banner](https://raw.githubusercontent.com/jpscalero/ets2-antigravity-engines-extreme/master/banner.png)
+![Banner](https://raw.githubusercontent.com/jpscalero/power-extreme-engines/master/banner.png)
 
 Suite de motores de alto rendimiento para **Euro Truck Simulator 2** y **American Truck Simulator** (v1.58+). Añade **599 motores por camión**, de **100 HP a 30.000 HP** en pasos de 50 HP.
 
@@ -12,12 +12,12 @@ Suite de motores de alto rendimiento para **Euro Truck Simulator 2** y **America
 
 | Juego | Paquete | Camiones | Archivos de motor | Carpeta de instalación |
 | --- | --- | ---: | ---: | --- |
-| Euro Truck Simulator 2 | `Antigravity_Extreme_Engines_ETS2_v1.1.scs` | 26 | 15.574 | `Documents/Euro Truck Simulator 2/mod` |
-| American Truck Simulator | `Antigravity_Extreme_Engines_ATS_v1.1.scs` | 19 | 11.381 | `Documents/American Truck Simulator/mod` |
+| Euro Truck Simulator 2 | `Power_Extreme_Engines_ETS2_v1.1.scs` | 26 | 15.574 | `Documents/Euro Truck Simulator 2/mod` |
+| American Truck Simulator | `Power_Extreme_Engines_ATS_v1.1.scs` | 19 | 11.381 | `Documents/American Truck Simulator/mod` |
 
 Total: **45 camiones** y **26.955 archivos de motor** entre los dos juegos.
 
-Descarga los paquetes en [Releases](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases) o créalos desde el código.
+Descarga los paquetes en [Releases](https://github.com/jpscalero/power-extreme-engines/releases) o créalos desde el código.
 
 ---
 
@@ -25,7 +25,7 @@ Descarga los paquetes en [Releases](https://github.com/jpscalero/ets2-antigravit
 
 1. Descarga el paquete `.scs` de tu juego.
 2. Cópialo en la carpeta `mod` de ese juego en Documentos.
-3. Abre el juego, entra en **Gestor de Mods**, activa **Antigravity Extreme Engines** y confirma.
+3. Abre el juego, entra en **Gestor de Mods**, activa **Power Extreme Engines** y confirma.
 4. Entra en un camión compatible y elige cualquier motor **MegaPower**.
 
 Guía completa y solución de problemas: **[Instalación](Instalacion-ES)**.
@@ -76,6 +76,6 @@ English pages: **[Home](Home)**.
 
 ## 🔗 Enlaces del proyecto
 
-- [Repositorio](https://github.com/jpscalero/ets2-antigravity-engines-extreme)
-- [Releases](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases)
-- [Issues](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose)
+- [Repositorio](https://github.com/jpscalero/power-extreme-engines)
+- [Releases](https://github.com/jpscalero/power-extreme-engines/releases)
+- [Issues](https://github.com/jpscalero/power-extreme-engines/issues/new/choose)

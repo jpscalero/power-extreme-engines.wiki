@@ -2,13 +2,13 @@
 
 [🇬🇧 English](Contributing) · **🇪🇸 Español**
 
-Gracias por ayudar a mejorar Antigravity Extreme Engines.
+Gracias por ayudar a mejorar Power Extreme Engines.
 
 ---
 
 ## Informar de un error
 
-Usa el [formulario de reporte de error](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose) e incluye:
+Usa el [formulario de reporte de error](https://github.com/jpscalero/power-extreme-engines/issues/new/choose) e incluye:
 
 - Juego (ETS2 o ATS) y versión del juego.
 - Versión del mod.
@@ -18,7 +18,7 @@ Usa el [formulario de reporte de error](https://github.com/jpscalero/ets2-antigr
 
 ## Sugerir una mejora
 
-Usa el [formulario de sugerencia](https://github.com/jpscalero/ets2-antigravity-engines-extreme/issues/new/choose). Indica si es para ETS2, ATS, los dos juegos o los scripts.
+Usa el [formulario de sugerencia](https://github.com/jpscalero/power-extreme-engines/issues/new/choose). Indica si es para ETS2, ATS, los dos juegos o los scripts.
 
 ## Enviar un pull request
 
@@ -47,11 +47,11 @@ Usa el [formulario de sugerencia](https://github.com/jpscalero/ets2-antigravity-
 
 ## Seguridad
 
-No abras un issue público para problemas de seguridad en scripts o workflows. Consulta [SECURITY.es.md](https://github.com/jpscalero/ets2-antigravity-engines-extreme/blob/master/SECURITY.es.md).
+No abras un issue público para problemas de seguridad en scripts o workflows. Consulta [SECURITY.es.md](https://github.com/jpscalero/power-extreme-engines/blob/master/SECURITY.es.md).
 
 ## Código de conducta
 
-Sé respetuoso e inclusivo. Consulta [CODE_OF_CONDUCT.es.md](https://github.com/jpscalero/ets2-antigravity-engines-extreme/blob/master/CODE_OF_CONDUCT.es.md).
+Sé respetuoso e inclusivo. Consulta [CODE_OF_CONDUCT.es.md](https://github.com/jpscalero/power-extreme-engines/blob/master/CODE_OF_CONDUCT.es.md).
 
 ---
 

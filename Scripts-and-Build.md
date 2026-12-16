@@ -10,8 +10,8 @@ All tools are in `scripts/` and use only the Python standard library. Python 3.9
 - Git (only to clone and commit)
 
 ```bash
-git clone https://github.com/jpscalero/ets2-antigravity-engines-extreme.git
-cd ets2-antigravity-engines-extreme
+git clone https://github.com/jpscalero/power-extreme-engines.git
+cd power-extreme-engines
 ```
 
 No `pip install` is needed.
@@ -97,8 +97,8 @@ Builds the `.scs` ZIP archives from the source folders plus `manifest.sii`, `des
 
 Output names come from `manifest.sii`:
 
-- `Antigravity_Extreme_Engines_ETS2_v<version>.scs`
-- `Antigravity_Extreme_Engines_ATS_v<version>.scs`
+- `Power_Extreme_Engines_ETS2_v<version>.scs`
+- `Power_Extreme_Engines_ATS_v<version>.scs`
 
 Example:
 
@@ -171,7 +171,7 @@ The exit code is `0` on success and `1` on failure.
 4. Create and push a tag:
 
    ```bash
-   git tag -a v1.2 -m "Antigravity Extreme Engines v1.2"
+   git tag -a v1.2 -m "Power Extreme Engines v1.2"
    git push origin v1.2
    ```
 

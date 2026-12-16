@@ -1,6 +1,6 @@
 # Compatibility — American Truck Simulator
 
-Package: `Antigravity_Extreme_Engines_ATS_v1.1.scs`  
+Package: `Power_Extreme_Engines_ATS_v1.1.scs`  
 Supported trucks: **19**  
 Engine files: **11,381** (19 × 599)  
 Target game version: **ATS v1.58+**

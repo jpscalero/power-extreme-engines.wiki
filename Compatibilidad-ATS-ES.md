@@ -1,6 +1,6 @@
 # Compatibilidad — American Truck Simulator (ES)
 
-Paquete: `Antigravity_Extreme_Engines_ATS_v1.1.scs`  
+Paquete: `Power_Extreme_Engines_ATS_v1.1.scs`  
 Camiones compatibles: **19**  
 Archivos de motor: **11.381** (19 × 599)  
 Versión objetivo: **ATS v1.58+**

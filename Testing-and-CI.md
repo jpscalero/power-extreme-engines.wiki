@@ -56,7 +56,7 @@ Trigger: push of a tag that starts with `v` (for example `v1.1`).
 | Validate sources | `python scripts/validate.py` |
 | Build packages | `python scripts/packer.py` |
 | Validate packages | `python scripts/validate.py --packages` |
-| Publish release | `softprops/action-gh-release@v2` with `Antigravity_Extreme_Engines_*.scs` |
+| Publish release | `softprops/action-gh-release@v2` with `Power_Extreme_Engines_*.scs` |
 
 The release includes both `.scs` files and automatic release notes.
 

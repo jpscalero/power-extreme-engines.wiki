@@ -1,6 +1,6 @@
 # Changelog
 
-Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/ets2-antigravity-engines-extreme/blob/master/CHANGELOG.md).
+Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power-extreme-engines/blob/master/CHANGELOG.md).
 
 ---
 
@@ -19,14 +19,14 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/ets2-
 - Release workflow uses `actions/setup-python`.
 
 ### Release
-- [v1.1 on GitHub](https://github.com/jpscalero/ets2-antigravity-engines-extreme/releases/tag/v1.1)
+- [v1.1 on GitHub](https://github.com/jpscalero/power-extreme-engines/releases/tag/v1.1)
 
 ---
 
 ## v1.0 — 2026-04-30
 
 ### Added
-- Initial release of Antigravity Extreme Engines.
+- Initial release of Power Extreme Engines.
 - 599 engines from 100 HP to 30,000 HP.
 - Custom torque curves for stability.
 - Generator and packer scripts.

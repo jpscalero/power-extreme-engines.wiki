@@ -58,7 +58,7 @@ Disparador: push de un tag que empieza por `v` (por ejemplo `v1.1`).
 | Validar fuentes | `python scripts/validate.py` |
 | Crear paquetes | `python scripts/packer.py` |
 | Validar paquetes | `python scripts/validate.py --packages` |
-| Publicar release | `softprops/action-gh-release@v2` con `Antigravity_Extreme_Engines_*.scs` |
+| Publicar release | `softprops/action-gh-release@v2` con `Power_Extreme_Engines_*.scs` |
 
 La release incluye los dos archivos `.scs` y notas automáticas.
 
