@@ -1,8 +1,8 @@
-# 💰 Power Extreme Money x20 (ES)
+# 💰 Power Extreme Money x28 (ES)
 
-[🇬🇧 English](Money-x20) · **🇪🇸 Español**
+[🇬🇧 English](Money-x28) · **🇪🇸 Español**
 
-Power Extreme Money x20 es un mod complementario para **Euro Truck Simulator 2** y **American Truck Simulator** (v1.58+). Multiplica por **20** las ganancias de los trabajos y mantiene igual el resto de la economía.
+Power Extreme Money x28 es un mod complementario para **Euro Truck Simulator 2** y **American Truck Simulator** (v1.58+). Multiplica por **28** las ganancias de los trabajos y mantiene igual el resto de la economía. El multiplicador x28 es un 40 % más que la versión x20 anterior.
 
 ---
 
@@ -10,8 +10,8 @@ Power Extreme Money x20 es un mod complementario para **Euro Truck Simulator 2**
 
 | Juego | Paquete | Carpeta de instalación |
 | --- | --- | --- |
-| Euro Truck Simulator 2 | `Power_Extreme_Money_x20_ETS2_v1.1.scs` | `Documents/Euro Truck Simulator 2/mod` |
-| American Truck Simulator | `Power_Extreme_Money_x20_ATS_v1.1.scs` | `Documents/American Truck Simulator/mod` |
+| Euro Truck Simulator 2 | `Power_Extreme_Money_x28_ETS2_v1.1.scs` | `Documents/Euro Truck Simulator 2/mod` |
+| American Truck Simulator | `Power_Extreme_Money_x28_ATS_v1.1.scs` | `Documents/American Truck Simulator/mod` |
 
 Descárgalos en [Releases](https://github.com/jpscalero/power-extreme-engines/releases) o créalos con los scripts.
 
@@ -19,24 +19,24 @@ Descárgalos en [Releases](https://github.com/jpscalero/power-extreme-engines/re
 
 ## ✨ Qué cambia
 
-El mod reemplaza `def/economy_data.sii` con el archivo de economía nativo del juego. Solo cinco valores de ingreso se multiplican por 20:
+El mod reemplaza `def/economy_data.sii` con el archivo de economía nativo del juego. Solo cinco valores de ingreso se multiplican por 28:
 
-| Campo | Qué paga | ETS2 original | ETS2 x20 | ATS original | ATS x20 |
+| Campo | Qué paga | ETS2 original | ETS2 x28 | ATS original | ATS x28 |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `fixed_revenue` | Parte fija de cada trabajo | 600 | 12.000 | 600 | 12.000 |
-| `revenue_coef_per_km` | Mercado de fletes y trabajos online/externos | 0,9 | 18,0 | 0,9 | 18,0 |
-| `cargo_market_revenue_coef_per_km` | Mercado de carga (tráiler propio) | 1,0 | 20,0 | 1,0 | 20,0 |
-| `driver_revenue_coef_per_km` | Trabajos rápidos y conductores contratados (fletes/rápidos) | 0,67 | 13,4 | 0,67 | 13,4 |
-| `driver_cargo_market_revenue_coef_per_km` | Conductores contratados (mercado de carga) | 0,70 | 14,0 | 0,77 | 15,4 |
+| `fixed_revenue` | Parte fija de cada trabajo | 600 | 16.800 | 600 | 16.800 |
+| `revenue_coef_per_km` | Mercado de fletes y trabajos online/externos | 0,9 | 25,2 | 0,9 | 25,2 |
+| `cargo_market_revenue_coef_per_km` | Mercado de carga (tráiler propio) | 1,0 | 28,0 | 1,0 | 28,0 |
+| `driver_revenue_coef_per_km` | Trabajos rápidos y conductores contratados (fletes/rápidos) | 0,67 | 18,76 | 0,67 | 18,76 |
+| `driver_cargo_market_revenue_coef_per_km` | Conductores contratados (mercado de carga) | 0,70 | 19,6 | 0,77 | 21,56 |
 
 El resto del archivo es idéntico al archivo original de cada juego.
 
 ### Trabajos incluidos
 
-- Mercado de fletes: pago por km x20 y parte fija x20.
-- Mercado de carga (tráiler propio): pago por km x20 y parte fija x20.
-- Trabajos rápidos: pago por km x20 y parte fija x20.
-- Conductores contratados: coeficiente de ingreso x20 en trabajos tipo flete y de mercado de carga.
+- Mercado de fletes: pago por km x28 y parte fija x28.
+- Mercado de carga (tráiler propio): pago por km x28 y parte fija x28.
+- Trabajos rápidos: pago por km x28 y parte fija x28.
+- Conductores contratados: coeficiente de ingreso x28 en trabajos tipo flete y de mercado de carga.
 
 ### Qué no cambia
 
@@ -45,7 +45,7 @@ El resto del archivo es idéntico al archivo original de cada juego.
 - Precios de camiones, tráilers, garajes y mejoras; préstamos e intereses.
 - Experiencia, bonos de habilidad, bono por nivel y bonos de aparcamiento.
 - Dinero inicial, mapa, cargas, camiones, tráilers y empresas.
-- Los gastos no se multiplican. Solo los ingresos se multiplican por 20.
+- Los gastos no se multiplican. Solo los ingresos se multiplican por 28.
 
 ---
 
@@ -54,12 +54,12 @@ El resto del archivo es idéntico al archivo original de cada juego.
 1. Cierra el juego.
 2. Copia el paquete de tu juego en la carpeta `mod` de Documentos.
 3. Inicia el juego y abre el **Gestor de Mods**.
-4. Pasa **Power Extreme Money x20** a la lista de mods activos y confirma.
-5. Carga el perfil y abre el mercado de trabajo. Los precios muestran el valor x20.
+4. Pasa **Power Extreme Money x28** a la lista de mods activos y confirma.
+5. Carga el perfil y abre el mercado de trabajo. Los precios muestran el valor x28.
 
 Notas:
 
-- Usa solo **un** mod de economía a la vez. Si otro mod de economía está activo, coloca **Power Extreme Money x20** por encima. No combines dos multiplicadores.
+- Usa solo **un** mod de economía a la vez. Si otro mod de economía está activo, coloca **Power Extreme Money x28** por encima. No combines dos multiplicadores.
 - No requiere DLC. Es seguro para perfiles existentes. Las ofertas actualizan su precio al cargar el mod.
 - Es independiente de Power Extreme Engines. Los dos mods pueden estar activos a la vez.
 

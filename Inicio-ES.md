@@ -17,14 +17,14 @@ Suite de motores de alto rendimiento para **Euro Truck Simulator 2** y **America
 
 Total: **45 camiones** y **26.955 archivos de motor** entre los dos juegos.
 
-### 💰 Mod complementario Money x20
+### 💰 Mod complementario Money x28
 
 | Juego | Paquete | Efecto |
 | --- | --- | --- |
-| Euro Truck Simulator 2 | `Power_Extreme_Money_x20_ETS2_v1.1.scs` | Ganancias x20 |
-| American Truck Simulator | `Power_Extreme_Money_x20_ATS_v1.1.scs` | Ganancias x20 |
+| Euro Truck Simulator 2 | `Power_Extreme_Money_x28_ETS2_v1.1.scs` | Ganancias x28 |
+| American Truck Simulator | `Power_Extreme_Money_x28_ATS_v1.1.scs` | Ganancias x28 |
 
-Multiplica por 20 la parte fija y todos los coeficientes de ingreso del Mercado de fletes, Mercado de carga, Trabajos rápidos y conductores contratados. Gastos, multas, XP y dinero inicial no cambian. Ver [Money x20 (ES)](Money-x20-ES).
+Multiplica por 28 la parte fija y todos los coeficientes de ingreso del Mercado de fletes, Mercado de carga, Trabajos rápidos y conductores contratados. Gastos, multas, XP y dinero inicial no cambian. Ver [Money x28 (ES)](Money-x28-ES).
 
 Descarga los paquetes en [Releases](https://github.com/jpscalero/power-extreme-engines/releases) o créalos desde el código.
 
@@ -36,7 +36,7 @@ Descarga los paquetes en [Releases](https://github.com/jpscalero/power-extreme-e
 2. Cópialo en la carpeta `mod` de ese juego en Documentos.
 3. Abre el juego, entra en **Gestor de Mods**, activa **Power Extreme Engines** y confirma.
 4. Entra en un camión compatible y elige cualquier motor **MegaPower**.
-5. Opcional: activa **Power Extreme Money x20** para multiplicar por 20 todas las ganancias de los trabajos. Ver [Money x20 (ES)](Money-x20-ES).
+5. Opcional: activa **Power Extreme Money x28** para multiplicar por 28 todas las ganancias de los trabajos. Ver [Money x28 (ES)](Money-x28-ES).
 
 Guía completa y solución de problemas: **[Instalación](Instalacion-ES)**.
 
@@ -50,7 +50,7 @@ Guía completa y solución de problemas: **[Instalación](Instalacion-ES)**.
 | [Compatibilidad ETS2](Compatibilidad-ETS2-ES) | Los 26 camiones de ETS2 con nombre interno y carpeta |
 | [Compatibilidad ATS](Compatibilidad-ATS-ES) | Los 19 camiones de ATS con nombre interno y carpeta |
 | [Catálogo de motores](Catalogo-de-Motores-ES) | Rango de potencia, par, curva, campos SII y reglas de nombres |
-| [Money x20 (ES)](Money-x20-ES) | Mod de ganancias: valores cambiados, instalación, notas y problemas |
+| [Money x28 (ES)](Money-x28-ES) | Mod de ganancias: valores cambiados, instalación, notas y problemas |
 | [Estructura del mod](Estructura-del-Mod-ES) | Repositorio, contenido del `.scs`, carga de motores y manifiesto |
 | [Scripts y compilación](Scripts-y-Compilacion-ES) | Generador, empaquetador, validador, opciones y publicación |
 | [Pruebas y CI](Pruebas-y-CI-ES) | Pruebas unitarias, validador y workflows de GitHub Actions |
@@ -69,7 +69,7 @@ English pages: **[Home](Home)**.
 - **Nombres internos correctos:** cada unidad es `eng_<hp>.<truck>.engine` en la carpeta real del camión.
 - **Sonidos originales:** cada motor incluye el `sound.sui` del camión.
 - **Paquetes separados:** uno para ETS2 y otro para ATS.
-- **Mod complementario Money x20:** multiplica por 20 todas las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
+- **Mod complementario Money x28:** multiplica por 28 todas las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
 - **Controles automáticos:** validador, 25 pruebas unitarias y CI en cada push.
 
 ### Resumen técnico

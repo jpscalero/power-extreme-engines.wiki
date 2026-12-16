@@ -91,7 +91,7 @@ INFO: [ATS] Generated 11381 engine files across 19 trucks.
 
 ## `money_generator.py`
 
-Crea `money_files/def/economy_data.sii` (ETS2) y `money_files_ats/def/economy_data.sii` (ATS) desde las plantillas originales de `money_templates/`. Multiplica los cinco valores de ingreso por `MONEY_MULTIPLIER` (20) y deja el resto de líneas igual.
+Crea `money_files/def/economy_data.sii` (ETS2) y `money_files_ats/def/economy_data.sii` (ATS) desde las plantillas originales de `money_templates/`. Multiplica los cinco valores de ingreso por `MONEY_MULTIPLIER` (28) y deja el resto de líneas igual.
 
 | Opción | Valores | Por defecto | Descripción |
 | --- | --- | --- | --- |
@@ -99,15 +99,15 @@ Crea `money_files/def/economy_data.sii` (ETS2) y `money_files_ats/def/economy_da
 | `--root` | ruta | raíz del repositorio | Carpeta raíz del repositorio |
 
 ```text
-INFO: [ETS2] Generated def/economy_data.sii (x20).
-INFO: [ATS] Generated def/economy_data.sii (x20).
+INFO: [ETS2] Generated def/economy_data.sii (x28).
+INFO: [ATS] Generated def/economy_data.sii (x28).
 ```
 
 ---
 
 ## `packer.py`
 
-Crea los cuatro archivos ZIP `.scs` (mod de motores + mod Money x20) con las carpetas de origen y sus metadatos.
+Crea los cuatro archivos ZIP `.scs` (mod de motores + mod Money x28) con las carpetas de origen y sus metadatos.
 
 | Opción | Por defecto | Descripción |
 | --- | --- | --- |
@@ -118,8 +118,8 @@ Los nombres salen de `manifest.sii`:
 
 - `Power_Extreme_Engines_ETS2_v<version>.scs`
 - `Power_Extreme_Engines_ATS_v<version>.scs`
-- `Power_Extreme_Money_x20_ETS2_v<version>.scs`
-- `Power_Extreme_Money_x20_ATS_v<version>.scs`
+- `Power_Extreme_Money_x28_ETS2_v<version>.scs`
+- `Power_Extreme_Money_x28_ATS_v<version>.scs`
 
 Ejemplo:
 
@@ -142,19 +142,19 @@ Comprueba el repositorio y, si se pide, los paquetes.
 Qué comprueba:
 
 - `manifest.sii`: campos obligatorios, categorías válidas, icono y descripción existentes, icono JPEG de 276x162 (máximo 1 MB), llaves equilibradas.
-- Money x20: `money_mod/manifest.sii` y metadatos, plantillas originales y `def/economy_data.sii` generado con los cinco ingresos exactamente x20.
+- Money x28: `money_mod/manifest.sii` y metadatos, plantillas originales y `def/economy_data.sii` generado con los cinco ingresos exactamente x28.
 - Carpetas de camiones: existen todas las esperadas y no hay ninguna inesperada.
 - Archivos de motor: exactamente 599 por camión, nombres `eng_100.sii` … `eng_30000.sii`, sin archivos extra.
 - Contenido: coincide con la plantilla, el accesorio es `eng_<hp>.<truck>.engine`, el par es `int(hp × 4.8)` y está `@include "sound.sui"` en la columna 0.
-- Paquetes (`--packages`): ZIP válido, archivos raíz obligatorios, versión del manifiesto, todas las rutas esperadas, sin rutas extra y contenido válido. También valida los dos paquetes Money x20 (archivos exactos, manifiesto, icono y economía).
+- Paquetes (`--packages`): ZIP válido, archivos raíz obligatorios, versión del manifiesto, todas las rutas esperadas, sin rutas extra y contenido válido. También valida los dos paquetes Money x28 (archivos exactos, manifiesto, icono y economía).
 
 Salida correcta:
 
 ```text
 [ETS2] version=1.1 trucks=26 engines=15574
 [ATS] version=1.1 trucks=19 engines=11381
-[MONEY ETS2] version=1.1 multiplier=x20 files=1
-[MONEY ATS] version=1.1 multiplier=x20 files=1
+[MONEY ETS2] version=1.1 multiplier=x28 files=1
+[MONEY ATS] version=1.1 multiplier=x28 files=1
 OK: all checks passed.
 ```
 

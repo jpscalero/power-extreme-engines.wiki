@@ -21,17 +21,17 @@ No `pip install` is needed.
 ## Commands
 
 ```bash
-# Rebuild all engine .sii files and both Money x20 economy files
+# Rebuild all engine .sii files and both Money x28 economy files
 python scripts/generator.py
 python scripts/money_generator.py
 
 # Run the unit tests
 python -m unittest discover -s tests -v
 
-# Validate sources (engines + Money x20)
+# Validate sources (engines + Money x28)
 python scripts/validate.py
 
-# Build all four .scs packages (engines + Money x20)
+# Build all four .scs packages (engines + Money x28)
 python scripts/packer.py
 
 # Validate sources and built packages
@@ -59,8 +59,8 @@ python scripts/validate.py --packages
 | `engine_rel_path(truck, hp)` | Returns `def/vehicle/truck/<truck>/engine/eng_<hp>.sii` |
 | `mod_filename(game, version)` | Returns the package file name |
 | `read_version(base_dir)` | Reads `package_version` from `manifest.sii` |
-| `MONEY_MULTIPLIER`, `MONEY_STOCK`, `MONEY_GAMES` | Money x20 multiplier (20), stock values and game paths |
-| `scaled_value()`, `expected_money_values()`, `money_mod_filename()` | Money x20 calculations and package names |
+| `MONEY_MULTIPLIER`, `MONEY_STOCK`, `MONEY_GAMES` | Money x28 multiplier (28), stock values and game paths |
+| `scaled_value()`, `expected_money_values()`, `money_mod_filename()` | Money x28 calculations and package names |
 
 ---
 
@@ -92,7 +92,7 @@ INFO: [ATS] Generated 11381 engine files across 19 trucks.
 
 ## `money_generator.py`
 
-Writes `money_files/def/economy_data.sii` (ETS2) and `money_files_ats/def/economy_data.sii` (ATS) from the stock templates in `money_templates/`. It multiplies the five income values by `MONEY_MULTIPLIER` (20) and keeps every other line unchanged.
+Writes `money_files/def/economy_data.sii` (ETS2) and `money_files_ats/def/economy_data.sii` (ATS) from the stock templates in `money_templates/`. It multiplies the five income values by `MONEY_MULTIPLIER` (28) and keeps every other line unchanged.
 
 | Option | Values | Default | Description |
 | --- | --- | --- | --- |
@@ -100,15 +100,15 @@ Writes `money_files/def/economy_data.sii` (ETS2) and `money_files_ats/def/econom
 | `--root` | path | repository root | Repository root folder |
 
 ```text
-INFO: [ETS2] Generated def/economy_data.sii (x20).
-INFO: [ATS] Generated def/economy_data.sii (x20).
+INFO: [ETS2] Generated def/economy_data.sii (x28).
+INFO: [ATS] Generated def/economy_data.sii (x28).
 ```
 
 ---
 
 ## `packer.py`
 
-Builds the four `.scs` ZIP archives (engine mod + Money x20 mod) from the source folders and their metadata files.
+Builds the four `.scs` ZIP archives (engine mod + Money x28 mod) from the source folders and their metadata files.
 
 | Option | Values | Default | Description |
 | --- | --- | --- | --- |
@@ -119,8 +119,8 @@ Output names come from `manifest.sii`:
 
 - `Power_Extreme_Engines_ETS2_v<version>.scs`
 - `Power_Extreme_Engines_ATS_v<version>.scs`
-- `Power_Extreme_Money_x20_ETS2_v<version>.scs`
-- `Power_Extreme_Money_x20_ATS_v<version>.scs`
+- `Power_Extreme_Money_x28_ETS2_v<version>.scs`
+- `Power_Extreme_Money_x28_ATS_v<version>.scs`
 
 Example:
 
@@ -143,19 +143,19 @@ Checks the repository and, optionally, the packages.
 What it checks:
 
 - `manifest.sii`: required fields, valid categories, referenced icon and description files, icon is a 276x162 JPEG (max 1 MB), balanced braces.
-- Money x20: `money_mod/manifest.sii` and metadata, stock templates, generated `def/economy_data.sii` with all five income values exactly x20.
+- Money x28: `money_mod/manifest.sii` and metadata, stock templates, generated `def/economy_data.sii` with all five income values exactly x28.
 - Truck folders: all expected folders exist and no unexpected folder is present.
 - Engine files: exactly 599 per truck, file names `eng_100.sii` … `eng_30000.sii`, no extra files.
 - Engine content: matches the generator template, accessory name equals `eng_<hp>.<truck>.engine`, torque equals `int(hp × 4.8)`, `@include "sound.sui"` is present at column 0.
-- Packages (`--packages`): valid ZIP, required root files, manifest version, all expected engine paths, no extra engine paths, engine content valid. Also validates both Money x20 packages (exact files, manifest, icon and economy data).
+- Packages (`--packages`): valid ZIP, required root files, manifest version, all expected engine paths, no extra engine paths, engine content valid. Also validates both Money x28 packages (exact files, manifest, icon and economy data).
 
 Successful output:
 
 ```text
 [ETS2] version=1.1 trucks=26 engines=15574
 [ATS] version=1.1 trucks=19 engines=11381
-[MONEY ETS2] version=1.1 multiplier=x20 files=1
-[MONEY ATS] version=1.1 multiplier=x20 files=1
+[MONEY ETS2] version=1.1 multiplier=x28 files=1
+[MONEY ATS] version=1.1 multiplier=x28 files=1
 OK: all checks passed.
 ```
 
