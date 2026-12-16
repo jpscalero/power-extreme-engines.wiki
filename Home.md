@@ -22,14 +22,14 @@ It adds **599 engines per truck**, from **100 HP to 30,000 HP** in 50 HP steps.
 
 Total: **45 trucks** and **26,955 engine files** across both games.
 
-### 💰 Money x28 companion mod
+### 💰 Money x44.8 companion mod
 
 | Game | Package | Effect |
 | --- | --- | --- |
-| Euro Truck Simulator 2 | `Power_Extreme_Money_x28_ETS2_v1.1.scs` | Job income x28 |
-| American Truck Simulator | `Power_Extreme_Money_x28_ATS_v1.1.scs` | Job income x28 |
+| Euro Truck Simulator 2 | `Power_Extreme_Money_x44.8_ETS2_v1.1.scs` | Job income x44.8 |
+| American Truck Simulator | `Power_Extreme_Money_x44.8_ATS_v1.1.scs` | Job income x44.8 |
 
-Multiplies fixed revenue and all income coefficients by 28 for Freight Market, Cargo Market, Quick Jobs and hired drivers. Expenses, fines, XP and starting money stay unchanged. See [Money x28](Money-x28).
+Multiplies fixed revenue and all income coefficients by 44.8 for Freight Market, Cargo Market, Quick Jobs and hired drivers. Expenses, fines, XP and starting money stay unchanged. See [Money x44.8](Money-x44.8).
 
 Download the packages from [Releases](https://github.com/jpscalero/power-extreme-engines/releases) or build them from source.
 
@@ -41,7 +41,7 @@ Download the packages from [Releases](https://github.com/jpscalero/power-extreme
 2. Copy it into the `mod` folder of that game in Documents.
 3. Start the game, open **Mod Manager**, activate **Power Extreme Engines** and confirm.
 4. Open a supported truck in a dealer or garage and choose any **MegaPower** engine.
-5. Optional: activate **Power Extreme Money x28** to multiply all job income by 28. See [Money x28](Money-x28).
+5. Optional: activate **Power Extreme Money x44.8** to multiply all job income by 44.8. See [Money x44.8](Money-x44.8).
 
 Full steps and troubleshooting: **[Installation](Installation)**.
 
@@ -55,7 +55,7 @@ Full steps and troubleshooting: **[Installation](Installation)**.
 | [Compatibility: ETS2](Compatibility-ETS2) | All 26 ETS2 trucks with internal names and engine folders |
 | [Compatibility: ATS](Compatibility-ATS) | All 19 ATS trucks with internal names and engine folders |
 | [Engine Catalog](Engine-Catalog) | Power range, torque table, torque curve, SII fields and naming rules |
-| [Money x28](Money-x28) | Money multiplier mod: changed values, install, notes and troubleshooting |
+| [Money x44.8](Money-x44.8) | Money multiplier mod: changed values, install, notes and troubleshooting |
 | [Mod Structure](Mod-Structure) | Repository layout and archive layout inside the `.scs` |
 | [Scripts and Build](Scripts-and-Build) | Generator, packer, validator, options and release steps |
 | [Testing and CI](Testing-and-CI) | Unit tests, validation and GitHub Actions workflows |
@@ -72,7 +72,7 @@ Full steps and troubleshooting: **[Installation](Installation)**.
 - **Correct internal names:** every unit is `eng_<hp>.<truck>.engine` in the real truck folder.
 - **Original engine sounds:** each engine includes the truck's own `sound.sui`.
 - **Separate ETS2 and ATS packages:** no mixed files, no conflicts between games.
-- **Money x28 companion mod:** multiplies all job income by 28 with the native economy file and five changed values.
+- **Money x44.8 companion mod:** multiplies all job income by 44.8 with the native economy file and five changed values.
 - **Automatic quality checks:** validator, 25 unit tests, CI on every push and pull request.
 
 ### Technical summary

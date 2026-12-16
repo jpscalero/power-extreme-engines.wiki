@@ -44,9 +44,9 @@ Historial completo con todos los detalles: [CHANGELOG.es.md](https://github.com/
 ## Sin publicar (herramientas del repositorio)
 
 ### Añadido
-- Mod complementario Power Extreme Money x28 para ETS2 y ATS: multiplica por 28 las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
-- Generador, plantillas originales, metadatos, soporte en empaquetador y validador, y paquetes `Power_Extreme_Money_x28_ETS2_v1.1.scs` y `Power_Extreme_Money_x28_ATS_v1.1.scs`.
-- Documentación de Money x28: `docs/MONEY.es.md`, `docs/MONEY.md`, [Money x28 (ES)](Money-x28-ES) y [Money x28](Money-x28).
+- Mod complementario Power Extreme Money x44.8 para ETS2 y ATS: multiplica por 44.8 las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
+- Generador, plantillas originales, metadatos, soporte en empaquetador y validador, y paquetes `Power_Extreme_Money_x44.8_ETS2_v1.1.scs` y `Power_Extreme_Money_x44.8_ATS_v1.1.scs`.
+- Documentación de Money x44.8: `docs/MONEY.es.md`, `docs/MONEY.md`, [Money x44.8 (ES)](Money-x44.8-ES) y [Money x44.8](Money-x44.8).
 - Módulo de especificación compartida `scripts/mod_spec.py`.
 - Validador `scripts/validate.py`.
 - 25 pruebas unitarias en `tests/test_mod.py`.
@@ -55,7 +55,7 @@ Historial completo con todos los detalles: [CHANGELOG.es.md](https://github.com/
 - Documentación bilingüe: README, guía de instalación, tablas de compatibilidad, guía de desarrollo, políticas y wiki.
 
 ### Cambiado
-- Multiplicador del mod de dinero subido un 40 % de x20 a x28: mismos cinco valores de ingreso, con x28 como nuevo valor por defecto.
+- Multiplicador del mod de dinero subido un 40 % de x20 a x28 y después un 60 % a x44.8: mismos cinco valores de ingreso, con x44.8 como nuevo valor por defecto.
 - El empaquetador lee la versión de `manifest.sii` y acepta `--output-dir`.
 - Finales de línea normalizados con `.gitattributes`.
 

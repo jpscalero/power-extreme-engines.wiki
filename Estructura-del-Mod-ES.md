@@ -110,7 +110,7 @@ mod_package : .package_data {
 - `description.txt` contiene la descripción en inglés y español que muestra el juego.
 - `mod_icon.jpg` es el icono del Gestor de Mods. Debe ser un JPEG de exactamente 276x162 px (máximo 1 MB).
 - `category[]` usa `tuning_parts`, una de las 18 categorías válidas del Gestor de Mods de SCS.
-- Power Extreme Money x28 tiene sus propios metadatos en `money_mod/` (`manifest.sii` con `category[]: "other"`, `description.txt`, `mod_icon.jpg`) y sus propios paquetes `Power_Extreme_Money_x28_ETS2_v<version>.scs` y `Power_Extreme_Money_x28_ATS_v<version>.scs`. Ver [Money x28 (ES)](Money-x28-ES).
+- Power Extreme Money x44.8 tiene sus propios metadatos en `money_mod/` (`manifest.sii` con `category[]: "other"`, `description.txt`, `mod_icon.jpg`) y sus propios paquetes `Power_Extreme_Money_x44.8_ETS2_v<version>.scs` y `Power_Extreme_Money_x44.8_ATS_v<version>.scs`. Ver [Money x44.8 (ES)](Money-x44.8-ES).
 
 ---
 
@@ -123,20 +123,20 @@ mod_package : .package_data {
 
 Las dos carpetas se generan desde `scripts/mod_spec.py`. No edites los `.sii` a mano: el validador compara cada archivo con la plantilla.
 
-### Archivos de Money x28
+### Archivos de Money x44.8
 
 | Juego | Plantilla original | Fuente generada | Ruta en el paquete |
 | --- | --- | --- | --- |
 | ETS2 | `money_templates/economy_data_ets2.sii` | `money_files/def/economy_data.sii` | `def/economy_data.sii` |
 | ATS | `money_templates/economy_data_ats.sii` | `money_files_ats/def/economy_data.sii` | `def/economy_data.sii` |
 
-Los dos archivos los crea `scripts/money_generator.py`. El validador los compara con la salida x28 del generador.
+Los dos archivos los crea `scripts/money_generator.py`. El validador los compara con la salida x44.8 del generador.
 
 ---
 
 ## Páginas relacionadas
 
 - [Catálogo de motores](Catalogo-de-Motores-ES)
-- [Money x28 (ES)](Money-x28-ES)
+- [Money x44.8 (ES)](Money-x44.8-ES)
 - [Scripts y compilación](Scripts-y-Compilacion-ES)
 - [Pruebas y CI](Pruebas-y-CI-ES)

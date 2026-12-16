@@ -21,7 +21,7 @@ python -m unittest discover -s tests -v
 | `TestValidation` | 3 | Detecta nombre de accesorio incorrecto, falta de `sound.sui` y `.scs` corrupto |
 | `TestPackaging` | 2 | Crea los dos paquetes en una carpeta temporal y los valida; comprueba el contenido y que no se mezclan archivos ETS2/ATS |
 | `TestGenerator` | 1 | El archivo ATS generado es igual al archivo guardado en el repositorio |
-| `TestMoney` | 8 | Valores x28; plantillas originales; fuentes Money válidas; metadatos válidos; el generador coincide con los archivos guardados; detecta un valor incorrecto; los dos paquetes Money se crean y validan; contenido exacto de los paquetes |
+| `TestMoney` | 8 | Valores x44.8; plantillas originales; fuentes Money válidas; metadatos válidos; el generador coincide con los archivos guardados; detecta un valor incorrecto; los dos paquetes Money se crean y validan; contenido exacto de los paquetes |
 
 ---
 

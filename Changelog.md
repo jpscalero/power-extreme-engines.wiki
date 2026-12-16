@@ -42,9 +42,9 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power
 ## Unreleased (repository tooling)
 
 ### Added
-- Power Extreme Money x28 companion mod for ETS2 and ATS: multiplies job income by 28 with the native economy file and five changed values.
-- Money x28 generator, stock templates, metadata, packer/validator support and packages `Power_Extreme_Money_x28_ETS2_v1.1.scs` and `Power_Extreme_Money_x28_ATS_v1.1.scs`.
-- Money x28 documentation: `docs/MONEY.md`, `docs/MONEY.es.md`, [Money x28](Money-x28) and [Money x28 (ES)](Money-x28-ES).
+- Power Extreme Money x44.8 companion mod for ETS2 and ATS: multiplies job income by 44.8 with the native economy file and five changed values.
+- Money x44.8 generator, stock templates, metadata, packer/validator support and packages `Power_Extreme_Money_x44.8_ETS2_v1.1.scs` and `Power_Extreme_Money_x44.8_ATS_v1.1.scs`.
+- Money x44.8 documentation: `docs/MONEY.md`, `docs/MONEY.es.md`, [Money x44.8](Money-x44.8) and [Money x44.8 (ES)](Money-x44.8-ES).
 - Shared specification module `scripts/mod_spec.py`.
 - Validator `scripts/validate.py`.
 - 25 unit tests in `tests/test_mod.py`.
@@ -54,7 +54,7 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power
 - Improved wiki.
 
 ### Changed
-- Money mod multiplier raised by 40% from x20 to x28: same five income values, with x28 as the new default.
+- Money mod multiplier raised by 40% from x20 to x28 and then by 60% to x44.8: same five income values, with x44.8 as the new default.
 - Packer reads the version from `manifest.sii` and accepts `--output-dir`.
 - Line endings normalized with `.gitattributes`.
 
