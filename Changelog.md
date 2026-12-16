@@ -17,6 +17,10 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power
 - Generator now matches the shipped engine files and uses correct truck folder names.
 - Packer builds both packages from absolute paths.
 - Release workflow uses `actions/setup-python`.
+- `@include "sound.sui"` starts at column 0 in every engine file, as the SII parser requires.
+- Manifest category changed from the invalid `engine` value to `tuning_parts`.
+- Mod icon is now a 276x162 JPG (`mod_icon.jpg`), the format required by the Mod Manager.
+- Validator checks manifest categories, icon format and dimensions, and the `@include` column position.
 
 ### Release
 - [v1.1 on GitHub](https://github.com/jpscalero/power-extreme-engines/releases/tag/v1.1)
@@ -40,7 +44,7 @@ Full history with all details: [CHANGELOG.md](https://github.com/jpscalero/power
 ### Added
 - Shared specification module `scripts/mod_spec.py`.
 - Validator `scripts/validate.py`.
-- 15 unit tests in `tests/test_mod.py`.
+- 17 unit tests in `tests/test_mod.py`.
 - CI workflow (`ci.yml`) and updated release workflow.
 - Issue forms, pull request template, Dependabot, `.gitattributes` and `.editorconfig`.
 - Documentation: install guide, compatibility tables, development guide, full README.

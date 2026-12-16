@@ -61,7 +61,7 @@ Full steps and troubleshooting: **[Installation](Installation)**.
 - **Correct internal names:** every unit is `eng_<hp>.<truck>.engine` in the real truck folder.
 - **Original engine sounds:** each engine includes the truck's own `sound.sui`.
 - **Separate ETS2 and ATS packages:** no mixed files, no conflicts between games.
-- **Automatic quality checks:** validator, 15 unit tests, CI on every push and pull request.
+- **Automatic quality checks:** validator, 17 unit tests, CI on every push and pull request.
 
 ### Technical summary
 

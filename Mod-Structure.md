@@ -30,10 +30,10 @@ power-extreme-engines/
 │   ├── packer.py                # Builds the .scs packages
 │   └── validate.py              # Checks manifest, sources and packages
 ├── tests/
-│   └── test_mod.py              # 15 unit tests
+│   └── test_mod.py              # 17 unit tests
 ├── manifest.sii                 # Version and metadata
 ├── description.txt              # In-game description (EN/ES)
-├── mod_icon.png                 # Mod icon
+├── mod_icon.jpg                 # Mod icon (276x162 JPEG)
 ├── README.md
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
@@ -53,7 +53,7 @@ A `.scs` mod is a ZIP archive. Both packages have this root:
 ```text
 manifest.sii
 description.txt
-mod_icon.png
+mod_icon.jpg
 def/
 └── vehicle/
     └── truck/
@@ -79,7 +79,7 @@ The ETS2 package contains only the 26 ETS2 truck folders. The ATS package contai
 1. The truck definition is `def/vehicle/truck/<truck>/data.sii`.
 2. The game reads every engine accessory in `def/vehicle/truck/<truck>/engine/`.
 3. Each file declares an `accessory_engine_data` unit named `<file_stem>.<truck>.engine`.
-4. `@include "sound.sui"` loads the sound configuration from the same `engine/` folder in the game archives (the truck's original sounds).
+4. `@include "sound.sui"` loads the sound configuration from the same `engine/` folder in the game archives (the truck's original sounds). This line must start at column 0, with no tab or spaces before `@include`.
 5. The engine appears in the engine selection list for that truck.
 
 If the unit name or folder does not match the real truck internal name, the game ignores the engine or logs an error.
@@ -97,8 +97,8 @@ mod_package : .package_data {
 	package_version: "1.1"
 	display_name: "Power Extreme Engines (ETS2 & ATS, 100-30,000 HP)"
 	author: "jpscalero"
-	category[]: "engine"
-	icon: "mod_icon.png"
+	category[]: "tuning_parts"
+	icon: "mod_icon.jpg"
 	description_file: "description.txt"
 }
 }
@@ -106,7 +106,8 @@ mod_package : .package_data {
 
 - `package_version` is the only place to change the version. The packer names files from it (`Power_Extreme_Engines_ETS2_v<version>.scs`, `Power_Extreme_Engines_ATS_v<version>.scs`).
 - `description.txt` contains the English and Spanish description shown in the game.
-- `mod_icon.png` is shown in Mod Manager.
+- `mod_icon.jpg` is shown in Mod Manager. It must be a JPEG of exactly 276x162 px (max 1 MB).
+- `category[]` uses `tuning_parts`, one of the 18 valid SCS Mod Manager categories.
 
 ---
 

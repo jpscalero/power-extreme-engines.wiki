@@ -8,7 +8,7 @@ El repositorio tiene un validador, una suite de pruebas unitarias y dos workflow
 
 ## Pruebas unitarias
 
-Archivo: `tests/test_mod.py` — 15 pruebas con `unittest` de la librería estándar.
+Archivo: `tests/test_mod.py` — 17 pruebas con `unittest` de la librería estándar.
 
 ```bash
 python -m unittest discover -s tests -v

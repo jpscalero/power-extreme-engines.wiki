@@ -89,7 +89,7 @@ INFO: [ATS] Generated 11381 engine files across 19 trucks.
 
 ## `packer.py`
 
-Builds the `.scs` ZIP archives from the source folders plus `manifest.sii`, `description.txt` and `mod_icon.png`.
+Builds the `.scs` ZIP archives from the source folders plus `manifest.sii`, `description.txt` and `mod_icon.jpg`.
 
 | Option | Default | Description |
 | --- | --- | --- |
@@ -120,10 +120,10 @@ Checks the repository and, optionally, the packages.
 
 What it checks:
 
-- `manifest.sii`: required fields, referenced icon and description files, balanced braces.
+- `manifest.sii`: required fields, valid categories, referenced icon and description files, icon is a 276x162 JPEG (max 1 MB), balanced braces.
 - Truck folders: all expected folders exist and no unexpected folder is present.
 - Engine files: exactly 599 per truck, file names `eng_100.sii` … `eng_30000.sii`, no extra files.
-- Engine content: matches the generator template, accessory name equals `eng_<hp>.<truck>.engine`, torque equals `int(hp × 4.8)`, `@include "sound.sui"` is present.
+- Engine content: matches the generator template, accessory name equals `eng_<hp>.<truck>.engine`, torque equals `int(hp × 4.8)`, `@include "sound.sui"` is present at column 0.
 - Packages (`--packages`): valid ZIP, required root files, manifest version, all expected engine paths, no extra engine paths, engine content valid.
 
 Successful output:

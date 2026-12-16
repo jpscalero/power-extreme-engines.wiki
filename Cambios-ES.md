@@ -19,6 +19,10 @@ Historial completo con todos los detalles: [CHANGELOG.es.md](https://github.com/
 - El generador ahora coincide con los archivos publicados y usa los nombres de carpeta correctos.
 - El empaquetador crea los dos paquetes con rutas absolutas.
 - El workflow de release usa `actions/setup-python`.
+- `@include "sound.sui"` empieza en la columna 0 en todos los archivos de motor, como exige el analizador SII.
+- Categoría del manifiesto cambiada del valor inválido `engine` a `tuning_parts`.
+- El icono del mod es ahora un JPG de 276x162 (`mod_icon.jpg`), el formato que exige el Gestor de Mods.
+- El validador comprueba categorías del manifiesto, formato y tamaño del icono y la columna de `@include`.
 
 ### Release
 - [v1.1 en GitHub](https://github.com/jpscalero/power-extreme-engines/releases/tag/v1.1)

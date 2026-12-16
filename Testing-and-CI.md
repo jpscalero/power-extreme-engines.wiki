@@ -6,7 +6,7 @@ The repository has a validator, a unit test suite and two GitHub Actions workflo
 
 ## Unit tests
 
-File: `tests/test_mod.py` — 15 tests using the standard library `unittest`.
+File: `tests/test_mod.py` — 17 tests using the standard library `unittest`.
 
 ```bash
 python -m unittest discover -s tests -v

@@ -58,7 +58,7 @@ English pages: **[Home](Home)**.
 - **Nombres internos correctos:** cada unidad es `eng_<hp>.<truck>.engine` en la carpeta real del camión.
 - **Sonidos originales:** cada motor incluye el `sound.sui` del camión.
 - **Paquetes separados:** uno para ETS2 y otro para ATS.
-- **Controles automáticos:** validador, 15 pruebas unitarias y CI en cada push.
+- **Controles automáticos:** validador, 17 pruebas unitarias y CI en cada push.
 
 ### Resumen técnico
 

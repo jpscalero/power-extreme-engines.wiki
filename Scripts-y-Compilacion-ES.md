@@ -91,7 +91,7 @@ INFO: [ATS] Generated 11381 engine files across 19 trucks.
 
 ## `packer.py`
 
-Crea los archivos ZIP `.scs` con las carpetas de origen más `manifest.sii`, `description.txt` y `mod_icon.png`.
+Crea los archivos ZIP `.scs` con las carpetas de origen más `manifest.sii`, `description.txt` y `mod_icon.jpg`.
 
 | Opción | Por defecto | Descripción |
 | --- | --- | --- |
@@ -122,10 +122,10 @@ Comprueba el repositorio y, si se pide, los paquetes.
 
 Qué comprueba:
 
-- `manifest.sii`: campos obligatorios, icono y descripción existentes, llaves equilibradas.
+- `manifest.sii`: campos obligatorios, categorías válidas, icono y descripción existentes, icono JPEG de 276x162 (máximo 1 MB), llaves equilibradas.
 - Carpetas de camiones: existen todas las esperadas y no hay ninguna inesperada.
 - Archivos de motor: exactamente 599 por camión, nombres `eng_100.sii` … `eng_30000.sii`, sin archivos extra.
-- Contenido: coincide con la plantilla, el accesorio es `eng_<hp>.<truck>.engine`, el par es `int(hp × 4.8)` y está `@include "sound.sui"`.
+- Contenido: coincide con la plantilla, el accesorio es `eng_<hp>.<truck>.engine`, el par es `int(hp × 4.8)` y está `@include "sound.sui"` en la columna 0.
 - Paquetes (`--packages`): ZIP válido, archivos raíz obligatorios, versión del manifiesto, todas las rutas esperadas, sin rutas extra y contenido válido.
 
 Salida correcta:
