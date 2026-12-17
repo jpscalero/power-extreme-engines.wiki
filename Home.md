@@ -18,9 +18,9 @@ It adds **599 engines per truck**, from **100 HP to 30,000 HP** in 50 HP steps.
 | Game | Package | Trucks | Engine files | Install folder |
 | --- | --- | ---: | ---: | --- |
 | Euro Truck Simulator 2 | `Power_Extreme_Engines_ETS2_v1.1.scs` | 26 | 15,574 | `Documents/Euro Truck Simulator 2/mod` |
-| American Truck Simulator | `Power_Extreme_Engines_ATS_v1.1.scs` | 19 | 11,381 | `Documents/American Truck Simulator/mod` |
+| American Truck Simulator | `Power_Extreme_Engines_ATS_v1.1.scs` | 19 | 11,381 + 177 stock | `Documents/American Truck Simulator/mod` |
 
-Total: **45 trucks** and **26,955 engine files** across both games.
+Total: **45 trucks** and **26,955 MegaPower engine files** across both games, plus **177 stock engine overrides** in the ATS package.
 
 ### 💰 Money x44.8 companion mod
 
@@ -40,7 +40,7 @@ Download the packages from [Releases](https://github.com/jpscalero/power-extreme
 1. Download the `.scs` package for your game.
 2. Copy it into the `mod` folder of that game in Documents.
 3. Start the game, open **Mod Manager**, activate **Power Extreme Engines** and confirm.
-4. Open a supported truck in a dealer or garage and choose any **MegaPower** engine.
+4. Open a supported truck in a dealer or garage and choose any engine in the list (MegaPower or stock). All are available from level 1.
 5. Optional: activate **Power Extreme Money x44.8** to multiply all job income by 44.8. See [Money x44.8](Money-x44.8).
 
 Full steps and troubleshooting: **[Installation](Installation)**.
@@ -68,12 +68,13 @@ Full steps and troubleshooting: **[Installation](Installation)**.
 ## ✨ Highlights
 
 - **Complete catalog:** 100 HP – 30,000 HP, step 50 HP, 599 engines per truck.
+- **All engines from level 1:** every MegaPower engine uses `unlock: 0`. The ATS package also unlocks the 177 stock truck engines from level 1.
 - **Stable torque curve:** low-RPM damping to reduce launch jumps and infinite wheelspin.
 - **Correct internal names:** every unit is `eng_<hp>.<truck>.engine` in the real truck folder.
 - **Original engine sounds:** each engine includes the truck's own `sound.sui`.
 - **Separate ETS2 and ATS packages:** no mixed files, no conflicts between games.
 - **Money x44.8 companion mod:** multiplies all job income by 44.8 with the native economy file and five changed values.
-- **Automatic quality checks:** validator, 25 unit tests, CI on every push and pull request.
+- **Automatic quality checks:** validator, 27 unit tests, CI on every push and pull request.
 
 ### Technical summary
 

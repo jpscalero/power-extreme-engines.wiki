@@ -2,7 +2,7 @@
 
 Package: `Power_Extreme_Engines_ATS_v1.1.scs`  
 Supported trucks: **19**  
-Engine files: **11,381** (19 × 599)  
+Engine files: **11,381** (19 × 599) + **177** stock engine overrides  
 Target game version: **ATS v1.58+**
 
 ---
@@ -54,6 +54,7 @@ Target game version: **ATS v1.58+**
 - One engine accessory per file: `eng_<hp>.<truck>.engine`, for example `eng_30000.kenworth.w900.engine`.
 - The truck's original sound set through `@include "sound.sui"`.
 - Price `2`, unlock level `0`.
+- Stock engine overrides: all 177 stock engine files of the 19 ATS trucks, copied from ATS 1.62.2.2 with `unlock: 0` and no other changes, so the full engine list is available from level 1.
 
 ---
 

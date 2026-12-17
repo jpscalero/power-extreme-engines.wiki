@@ -13,9 +13,9 @@ Suite de motores de alto rendimiento para **Euro Truck Simulator 2** y **America
 | Juego | Paquete | Camiones | Archivos de motor | Carpeta de instalación |
 | --- | --- | ---: | ---: | --- |
 | Euro Truck Simulator 2 | `Power_Extreme_Engines_ETS2_v1.1.scs` | 26 | 15.574 | `Documents/Euro Truck Simulator 2/mod` |
-| American Truck Simulator | `Power_Extreme_Engines_ATS_v1.1.scs` | 19 | 11.381 | `Documents/American Truck Simulator/mod` |
+| American Truck Simulator | `Power_Extreme_Engines_ATS_v1.1.scs` | 19 | 11.381 + 177 de serie | `Documents/American Truck Simulator/mod` |
 
-Total: **45 camiones** y **26.955 archivos de motor** entre los dos juegos.
+Total: **45 camiones** y **26.955 motores MegaPower** entre los dos juegos, más **177 motores de serie sustituidos** en el paquete de ATS.
 
 ### 💰 Mod complementario Money x44.8
 
@@ -35,7 +35,7 @@ Descarga los paquetes en [Releases](https://github.com/jpscalero/power-extreme-e
 1. Descarga el paquete `.scs` de tu juego.
 2. Cópialo en la carpeta `mod` de ese juego en Documentos.
 3. Abre el juego, entra en **Gestor de Mods**, activa **Power Extreme Engines** y confirma.
-4. Entra en un camión compatible y elige cualquier motor **MegaPower**.
+4. Entra en un camión compatible y elige cualquier motor de la lista (MegaPower o de serie). Todos están disponibles desde el nivel 1.
 5. Opcional: activa **Power Extreme Money x44.8** para multiplicar por 44.8 todas las ganancias de los trabajos. Ver [Money x44.8 (ES)](Money-x44.8-ES).
 
 Guía completa y solución de problemas: **[Instalación](Instalacion-ES)**.
@@ -65,12 +65,13 @@ English pages: **[Home](Home)**.
 ## ✨ Características
 
 - **Catálogo completo:** 100 HP – 30.000 HP, paso de 50 HP, 599 motores por camión.
+- **Todos los motores desde el nivel 1:** cada motor MegaPower usa `unlock: 0`. El paquete de ATS también desbloquea los 177 motores de serie desde el nivel 1.
 - **Curva de par estable:** amortigua la potencia a bajas RPM para reducir saltos y patinaje.
 - **Nombres internos correctos:** cada unidad es `eng_<hp>.<truck>.engine` en la carpeta real del camión.
 - **Sonidos originales:** cada motor incluye el `sound.sui` del camión.
 - **Paquetes separados:** uno para ETS2 y otro para ATS.
 - **Mod complementario Money x44.8:** multiplica por 44.8 todas las ganancias de los trabajos con el archivo de economía nativo y cinco valores cambiados.
-- **Controles automáticos:** validador, 25 pruebas unitarias y CI en cada push.
+- **Controles automáticos:** validador, 27 pruebas unitarias y CI en cada push.
 
 ### Resumen técnico
 

@@ -30,7 +30,7 @@ power-extreme-engines/
 │   ├── packer.py                # Builds the .scs packages
 │   └── validate.py              # Checks manifest, sources and packages
 ├── tests/
-│   └── test_mod.py              # 25 unit tests
+│   └── test_mod.py              # 27 unit tests
 ├── manifest.sii                 # Version and metadata
 ├── description.txt              # In-game description (EN/ES)
 ├── mod_icon.jpg                 # Mod icon (276x162 JPEG)
@@ -117,7 +117,7 @@ mod_package : .package_data {
 | Game | Source folder | Trucks | Engine files |
 | --- | --- | ---: | ---: |
 | ETS2 | `mod_files/` | 26 | 15,574 |
-| ATS | `mod_files_ats/` | 19 | 11,381 |
+| ATS | `mod_files_ats/` | 19 | 11,381 + 177 stock overrides |
 
 Both trees are generated from `scripts/mod_spec.py`. Never edit the engine `.sii` files by hand: the validator compares every file with the template.
 

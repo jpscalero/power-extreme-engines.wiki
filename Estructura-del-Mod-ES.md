@@ -32,7 +32,7 @@ power-extreme-engines/
 │   ├── packer.py                # Crea los paquetes .scs
 │   └── validate.py              # Comprueba manifiesto, fuentes y paquetes
 ├── tests/
-│   └── test_mod.py              # 25 pruebas unitarias
+│   └── test_mod.py              # 27 pruebas unitarias
 ├── manifest.sii                 # Versión y metadatos
 ├── description.txt              # Descripción del juego (EN/ES)
 ├── mod_icon.jpg                 # Icono del mod (JPEG 276x162)
@@ -119,7 +119,7 @@ mod_package : .package_data {
 | Juego | Carpeta de origen | Camiones | Archivos de motor |
 | --- | --- | ---: | ---: |
 | ETS2 | `mod_files/` | 26 | 15.574 |
-| ATS | `mod_files_ats/` | 19 | 11.381 |
+| ATS | `mod_files_ats/` | 19 | 11.381 + 177 motores de serie |
 
 Las dos carpetas se generan desde `scripts/mod_spec.py`. No edites los `.sii` a mano: el validador compara cada archivo con la plantilla.
 

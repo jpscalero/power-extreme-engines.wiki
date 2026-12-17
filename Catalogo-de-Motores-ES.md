@@ -78,6 +78,12 @@ El validador (`scripts/validate.py`) comprueba estas reglas en los 26.955 archiv
 
 ---
 
+## Motores de serie (ATS)
+
+El paquete de ATS incluye también los 177 archivos de motor de serie de los 19 camiones de ATS, copiados de ATS 1.62.2.2 con `unlock: 0` y sin otros cambios. Conservan su nombre original (por ejemplo `isx12.sii`), precio, par, curvas y sonidos. El validador comprueba `unlock: 0` en cada motor de serie. Los motores de serie de ETS2 no se cambian.
+
+---
+
 ## Consejos
 
 - Empieza con un motor moderado (750–1500 HP) para acostumbrarte al par extra.

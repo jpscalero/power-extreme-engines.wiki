@@ -8,7 +8,7 @@ El repositorio tiene un validador, una suite de pruebas unitarias y dos workflow
 
 ## Pruebas unitarias
 
-Archivo: `tests/test_mod.py` — 25 pruebas con `unittest` de la librería estándar.
+Archivo: `tests/test_mod.py` — 27 pruebas con `unittest` de la librería estándar.
 
 ```bash
 python -m unittest discover -s tests -v
@@ -17,7 +17,7 @@ python -m unittest discover -s tests -v
 | Clase de prueba | Pruebas | Qué comprueba |
 | --- | ---: | --- |
 | `TestSpec` | 5 | 599 valores de HP de 100 a 30.000; relación de par; listas de camiones sin duplicados; contenido del motor generado; versión del manifiesto |
-| `TestRepository` | 4 | Campos del manifiesto; las dos carpetas de origen válidas (45 camiones, 26.955 motores); todos los camiones en README y docs EN/ES; todos los pares de documentos bilingües existen |
+| `TestRepository` | 6 | Campos del manifiesto; las dos carpetas de origen válidas (45 camiones, 26.955 motores); 177 motores de serie de ATS con `unlock: 0`; el validador detecta un motor de serie bloqueado; todos los camiones en README y docs EN/ES; todos los pares de documentos bilingües existen |
 | `TestValidation` | 3 | Detecta nombre de accesorio incorrecto, falta de `sound.sui` y `.scs` corrupto |
 | `TestPackaging` | 2 | Crea los dos paquetes en una carpeta temporal y los valida; comprueba el contenido y que no se mezclan archivos ETS2/ATS |
 | `TestGenerator` | 1 | El archivo ATS generado es igual al archivo guardado en el repositorio |

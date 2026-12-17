@@ -2,7 +2,7 @@
 
 Paquete: `Power_Extreme_Engines_ATS_v1.1.scs`  
 Camiones compatibles: **19**  
-Archivos de motor: **11.381** (19 × 599)  
+Archivos de motor: **11.381** (19 × 599) + **177** motores de serie sustituidos  
 Versión objetivo: **ATS v1.58+**
 
 ---
@@ -36,6 +36,7 @@ Versión objetivo: **ATS v1.58+**
 ## Notas
 
 - **Cada camión recibe** 599 archivos `eng_<hp>.sii` con la unidad `eng_<hp>.<truck>.engine`, precio 2 y sonido original del camión (`@include "sound.sui"`).
+- **Motores de serie:** el paquete incluye los 177 archivos de motor de serie de los 19 camiones de ATS, copiados de ATS 1.62.2.2 con `unlock: 0` y sin otros cambios. Toda la lista de motores está disponible desde el nivel 1.
 - **International** usa `intnational.*` (sin "er"), por ejemplo `intnational.lonestar`. Es el nombre interno oficial de SCS y debe coincidir con el juego.
 - **Volvo VNR Electric** (`volvo.vnr_e`) está incluido. Es un camión eléctrico del juego base; los motores MegaPower se añaden como accesorios de motor extra.
 - **Camiones moddeados:** no son compatibles.

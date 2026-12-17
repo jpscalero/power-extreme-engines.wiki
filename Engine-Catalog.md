@@ -122,6 +122,12 @@ The validator (`scripts/validate.py`) checks all of these rules for every one of
 
 ---
 
+## Stock engine overrides (ATS)
+
+The ATS package also includes the 177 stock engine files of the 19 ATS trucks, copied from ATS 1.62.2.2 with `unlock: 0` and no other changes. They keep their original names (for example `isx12.sii`), prices, torque, curves and sounds. The validator checks `unlock: 0` in every stock override. ETS2 stock engines are not changed.
+
+---
+
 ## Driving tips
 
 - Start with a moderate engine (for example 750–1500 HP) to get used to the extra torque.
