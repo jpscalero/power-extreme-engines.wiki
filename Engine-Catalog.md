@@ -48,7 +48,7 @@ Why: with extreme torque, the Prism3D physics can spin the wheels or jump at ver
 | --- | --- | --- |
 | `name` | `MegaPower <hp> HP` | Shown in the engine list |
 | `price` | `2` | All engines cost the same |
-| `unlock` | `0` | Available from the start |
+| `unlock` | `0` | Available from level 1 |
 | `info[]` | `<hp> @@hp@@ (<torque> @@nm@@)` | Summary line in the UI |
 | `icon` | `engine_01` | Base-game engine icon (ETS2 and ATS) |
 | `torque` | `int(hp × 4.8)` | Nm |

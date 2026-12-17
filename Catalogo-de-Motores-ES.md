@@ -48,7 +48,7 @@ Todos los motores usan la misma `torque_curve` normalizada:
 | --- | --- | --- |
 | `name` | `MegaPower <hp> HP` | Nombre en la lista de motores |
 | `price` | `2` | Todos los motores cuestan lo mismo |
-| `unlock` | `0` | Disponible desde el principio |
+| `unlock` | `0` | Disponible desde el nivel 1 |
 | `info[]` | `<hp> @@hp@@ (<torque> @@nm@@)` | Resumen en la interfaz |
 | `icon` | `engine_01` | Icono de motor del juego base |
 | `torque` | `int(hp × 4.8)` | Nm |
